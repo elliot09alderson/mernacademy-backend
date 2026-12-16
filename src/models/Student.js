@@ -67,6 +67,11 @@ const studentSchema = new mongoose.Schema({
     type: Boolean,
     default: false
   },
+  status: {
+    type: String,
+    enum: ['pending', 'contacted', 'not-interested'],
+    default: 'pending'
+  },
   achievements: [{
     title: String,
     description: String,
